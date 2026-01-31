@@ -23,8 +23,9 @@
   Tailwind v4 uses native CSS variables for customization.
 */
 :root {
-  --background: #ffffff; 
-  --foreground: #2F3A53; /* Using Professional Navy for text instead of pure black for better readability */
+  --background: #ffffff;
+  --foreground: #2F3A53;
+  /* Using Professional Navy for text instead of pure black for better readability */
 }
 
 @media (prefers-color-scheme: dark) {
