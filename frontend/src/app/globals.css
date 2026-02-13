@@ -4,36 +4,22 @@
   --font-geist-sans: "Geist Var", sans-serif;
   --font-geist-mono: "Geist Mono Var", monospace;
 
-  /* Brand Colors - Vistaprint Inspired */
   --color-brand-blue: #006196;
   --color-brand-navy: #2F3A53;
   --color-brand-black: #000000;
-
-  /* Accents */
   --color-accent-gold: #FAA837;
   --color-accent-red: #9A0202;
   --color-accent-green: #00B67A;
 
-  /* Backgrounds */
   --color-paper: #F0EFE1;
   --color-clay: #F4F4F4;
 }
 
-/* 
-  Tailwind v4 uses native CSS variables for customization.
-*/
 :root {
   --background: #ffffff;
   --foreground: #2F3A53;
-  /* Using Professional Navy for text instead of pure black for better readability */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
   color: var(--foreground);

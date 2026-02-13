@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js 14 + Tailwind v4 + Biome",
-  description: "Modern Frontend Setup",
+  title: "Photocopy Hoàng Dung",
+  description: "Photocopy Hoàng Dung",
 };
 
 import { Header } from "~/components/layouts/header";
@@ -29,10 +29,10 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <Header />
-        <main className="flex-grow">
+        <main>
           {children}
         </main>
         <Footer />
