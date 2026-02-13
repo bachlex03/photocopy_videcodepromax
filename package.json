@@ -13,5 +13,8 @@
     "google-antigravity"
   ],
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.15"
+  }
 }

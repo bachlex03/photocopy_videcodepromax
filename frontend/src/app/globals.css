@@ -3,26 +3,34 @@
 @theme {
   --font-geist-sans: "Geist Var", sans-serif;
   --font-geist-mono: "Geist Mono Var", monospace;
+  --font-inter: var(--font-inter);
+  --font-bodoni: var(--font-bodoni);
 
-  --color-brand-blue: #006196;
-  --color-brand-navy: #2F3A53;
-  --color-brand-black: #000000;
-  --color-accent-gold: #FAA837;
-  --color-accent-red: #9A0202;
-  --color-accent-green: #00B67A;
+  /* --color-brand-deep: #0A0A0A;
+  --color-brand-accent: #1E3A8A;
+  --color-surface: #FFFFFF;
+  --color-text-main: #111111;
+  --color-text-sub: #666666;
 
-  --color-paper: #F0EFE1;
-  --color-clay: #F4F4F4;
+  --color-brand-blue: var(--color-brand-accent);
+  --color-brand-navy: var(--color-brand-deep);
+  --color-brand-black: var(--color-brand-deep); */
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #2F3A53;
+  --header-height: 80px;
+  /* --background: #ffffff; */
+  /* --foreground: #111111; */
 }
 
+@media (min-width: 768px) {
+  :root {
+    --header-height: 96px;
+  }
+}
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: var(--font-geist-sans);
+  /* color: var(--foreground); */
+  /* background: var(--background); */
+  /* font-family: var(--font-geist-sans); */
 }
